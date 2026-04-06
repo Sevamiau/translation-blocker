@@ -1,0 +1,10 @@
+chrome/_metadata/
+chrome/metadata/
+
+web-ext-artifacts/
+.firefox-config/
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": { "urlFilter": "translate.googleapis.com", "resourceTypes": ["xmlhttprequest", "script", "sub_frame", "main_frame", "other"] }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": { "urlFilter": "translation.googleapis.com", "resourceTypes": ["xmlhttprequest", "script", "sub_frame", "main_frame", "other"] }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": { "urlFilter": "translate.google.com", "resourceTypes": ["xmlhttprequest", "script", "sub_frame", "main_frame", "other"] }
+  },
+  {
+    "id": 4,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": { "urlFilter": "api.deepl.com", "resourceTypes": ["xmlhttprequest", "script", "sub_frame", "main_frame", "other"] }
+  },
+  {
+    "id": 5,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": { "urlFilter": "www2.deepl.com", "resourceTypes": ["xmlhttprequest", "script", "sub_frame", "main_frame", "other"] }
+  },
+  {
+    "id": 6,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": { "urlFilter": "api.cognitive.microsofttranslator.com", "resourceTypes": ["xmlhttprequest", "script", "sub_frame", "main_frame", "other"] }
+  },
+  {
+    "id": 7,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": { "urlFilter": "api.translator.microsoft.com", "resourceTypes": ["xmlhttprequest", "script", "sub_frame", "main_frame", "other"] }
+  },
+  {
+    "id": 8,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": { "urlFilter": "libretranslate.com", "resourceTypes": ["xmlhttprequest", "script", "sub_frame", "main_frame", "other"] }
+  },
+  {
+    "id": 9,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": { "urlFilter": "translate.yandex.com", "resourceTypes": ["xmlhttprequest", "script", "sub_frame", "main_frame", "other"] }
+  },
+  {
+    "id": 10,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": { "urlFilter": "translate.yandex.net", "resourceTypes": ["xmlhttprequest", "script", "sub_frame", "main_frame", "other"] }
+  }
+]

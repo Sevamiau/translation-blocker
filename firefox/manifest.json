@@ -1,0 +1,43 @@
+{
+  "manifest_version": 2,
+  "name": "Translation Blocker",
+  "version": "1.0",
+  "description": "Blocks all browser and web-based translation (Firefox).",
+
+  "permissions": [
+    "webRequest",
+    "webRequestBlocking",
+    "storage",
+    "tabs",
+    "<all_urls>"
+  ],
+
+  "background": {
+    "scripts": ["compat.js", "background.js"],
+    "persistent": true
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["compat.js", "content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+
+  "browser_action": {
+    "default_icon": { "48": "icon.png" },
+    "default_title": "Translation Blocker",
+    "default_popup": "popup.html"
+  },
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "translation-blocker@local",
+      "strict_min_version": "109.0"
+    }
+  },
+
+  "icons": { "48": "icon.png", "128": "icon.png" }
+}
